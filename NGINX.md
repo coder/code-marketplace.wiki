@@ -84,6 +84,6 @@ Then restart NGINX:
 sudo systemctl restart nginx
 ```
 
-6. DNS
+## 6. DNS
 
 Point `marketplace.example` to your server's IP address.
